@@ -19,4 +19,4 @@ Code for the chess board is located in the chessClient directory. The chess boar
 
 ## _Modal:
 
-This is a imported component that overlays the page when a mentor or a student finds a game. 
+This is a imported component that overlays the page when a mentor or a student are looking for a game. 
