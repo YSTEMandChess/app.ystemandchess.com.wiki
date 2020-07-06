@@ -4,3 +4,18 @@ One thing that you will have to run every time you want to create a match in the
 
 ## Libraries Used
 Our program uses the JWT firebase authentication library for JWT authentication and uses the mongodb driver for communication with the mongodb server.
+
+## File Descriptions
+
+`delete.php`
+`endMeeting.php`
+endSearch.php
+getInfo.php
+index.php
+isInMeeting.php
+newGame.php
+pairUp.php
+startMeeting.php
+testQueries.txt
+verify.php
+verifyNoEcho.php
