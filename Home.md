@@ -1,1 +1,2 @@
-Welcome to the frontend wiki!
+* Front end: https://github.com/YSTEMandChess/frontend/wiki/Frontend-Documention
+* Back end: 
