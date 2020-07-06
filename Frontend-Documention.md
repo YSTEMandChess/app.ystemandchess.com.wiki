@@ -1,6 +1,6 @@
 The frontend for our application is built with Nodejs, and Angular 9 with SCSS.
 
-Organization:
+**Organization:**
 
 Pages & Overlays:
 We generate angular components for all pages and overlays on the site. The pages directory contains all of the different pages that can be navigated to by user. The components outside of the pages directory are overlays, or components present on multiple pages through out the site for easy integration. So if you want to display something across every page create the component outside of the pages directory. 
