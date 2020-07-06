@@ -7,26 +7,60 @@ Our program uses the JWT firebase authentication library for JWT authentication 
 
 ## File Descriptions
 
-`delete.php`
+`delete.php` (Parameters: `jwt`)
+
+Delete a user from the database given their jwt.
 
 
 
-`endMeeting.php`
+`endMeeting.php` (Parameters: `jwt`)
 
-`endSearch.php`
+Ends the meeting of a student and a mentor.
 
-`getInfo.php`
 
-`index.php`
 
-`isInMeeting.php`
+`endSearch.php` (Parameters: `jwt`)
 
-`newGame.php`
+Ends the search for a meeting of a student or mentor.
 
-`pairUp.php`
 
-`startMeeting.php`
 
-`verify.php`
+`getInfo.php` (Parameters: `jwt`)
 
-`verifyNoEcho.php`
+Gets info about a parent's children.
+
+
+
+`index.php` (Parameters: `username`, `password`, `firstName`, `lastName`, `reason`, `email`, `students`,`parentUsername`, `role` )
+
+Read comments in file for more detailed information, however mainly it creates and verifies users.
+
+
+
+`isInMeeting.php` (Parameters: `jwt`)
+
+Checks to see if a student or mentor is currently in a meeting.
+
+
+
+`newGame.php` (Parameters: `jwt`)
+
+Add a mentor or student to the corresponding waiting list. 
+
+
+
+`pairUp.php ` (No Parameters)
+
+Make all possible matches of students and mentors and create meetings for them.
+
+
+
+`verify.php` (Parameters: `jwt`)
+
+Verify the validity of the jwt. This checks to ensure that it has not been tampered with.
+
+
+
+`verifyNoEcho.php ` (Parameters: `jwt`)
+
+Verify the validity of the jwt. Instead of echoing out the status, returns it.
