@@ -1,4 +1,4 @@
-The frontend for our application is built with Nodejs, and Angular 9 with SCSS.
+The frontend for our application is built with Angular 9 with SCSS.
 
 **Pages & Overlays:**
 
