@@ -11,7 +11,7 @@ All images on the site are stored in assets/images. Please add new images to thi
 
 ## Cookies:
 
-Cookies are used to store user information to keep them logged in for a period of time. That way a user can leave or refresh the page and continue to be signed in. We store users information using a JWT web token that is sent to the server and verified. So any information that needs to be stored about the user across pages should be added to the cookie.
+Cookies are used to store user information to keep them logged in for a period of time. That way a user can leave or refresh the page and continue to be signed in. We store users information using a JWT web token that is sent to the server and verified. Any information that needs to be stored about the user across pages should be added to the cookie. Cookies are checked and verified in the header component which is embedded into every page on the site within initialization of the page. Information in the cookie is also used to prevent users from accessing pages they should not. This logic is within the header component as well.
 
 ## ChessBoard:
 
