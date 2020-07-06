@@ -8,14 +8,25 @@ Our program uses the JWT firebase authentication library for JWT authentication 
 ## File Descriptions
 
 `delete.php`
+
+
+
 `endMeeting.php`
-endSearch.php
-getInfo.php
-index.php
-isInMeeting.php
-newGame.php
-pairUp.php
-startMeeting.php
-testQueries.txt
-verify.php
-verifyNoEcho.php
+
+`endSearch.php`
+
+`getInfo.php`
+
+`index.php`
+
+`isInMeeting.php`
+
+`newGame.php`
+
+`pairUp.php`
+
+`startMeeting.php`
+
+`verify.php`
+
+`verifyNoEcho.php`
