@@ -15,7 +15,7 @@ Cookies are used to store user information to keep them logged in for a period o
 
 ## ChessBoard:
 
-Code for the chess board is located in the chessClient directory. The chess board and chess logic on the site is a separate entity from the angular components. We use two javascript libraries to generate the board, pieces, and move logic. Chessboardjs (https://chessboardjs.com) is where the board, and pieces are generated. Changing the styling of the board will require modifying chessboardjs. Move validation is achieved using chessjs (https://github.com/jhlywa/chess.js/). If you want to modify logic, or add rules then this library contains a multitude of functions to do so. All of the logic is located within index.html within the script section.
+Code for the chess board is located in the chessClient directory. In order for this to run properly you must move all of the files in chessClient into your apache directory. On Ubuntu it should be /var/www/html. Then index.html should be hosted on localhost. The chess board and chess logic on the site is a separate entity from the angular components. We use two javascript libraries to generate the board, pieces, and move logic. Chessboardjs (https://chessboardjs.com) is where the board, and pieces are generated. Changing the styling of the board will require modifying chessboardjs. Move validation is achieved using chessjs (https://github.com/jhlywa/chess.js/). If you want to modify logic, or add rules then this library contains a multitude of functions to do so. All of the logic is located within index.html within the script section.
 
 ## _Modal:
 
