@@ -36,5 +36,5 @@ Within this directory is the footer for the site used across every page. The cod
 
 This directory contains the code for all of the pages across the site. Let's go over the important components to know about.
 
-The `play` component is a component used across pages to display the chess board to student/mentor sessions. This component additionally contains the [Agora](https://www.agora.io/en/) module which is used as our video streaming service. We use web sockets to transfer events on the front-end to the chess board. The chess board itself and logic is contained within the [ChessClient]() component outside of Angular.
+The `play` component is a component used across pages to display the chess board to student/mentor sessions. This component additionally contains the [Agora](https://www.agora.io/en/) module which is used as our video streaming service. We use web sockets to transfer events on the front-end to the our [ChessServer](Add url here) component. Once our chess server has sent a socket message back to our `play` component we post the data to our chess client component. The chess board itself and logic is contained within the [ChessClient](https://github.com/YSTEMandChess/app.ystemandchess.com/wiki/ChessClient) component outside of Angular.
 
