@@ -42,5 +42,7 @@ The 'piece-lessons' component is the component used to allow students to choose 
 
 The other components within the `pages` directory are all different pages across the site. None of them are a child component in any way, unlike the other components I discussed.
 
+# Local Storage
+
 
 
