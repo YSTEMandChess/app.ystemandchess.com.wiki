@@ -4,7 +4,7 @@ The `chessClient` component contains the chess board itself and the chess logic.
 
 ## ChessBoardJS
 
-[ChessboardJS](https://chessboardjs.com/) is used to create the chessboard itself. If a developer seeks to alter styling to the chess board they will have to do it with this library. POSTS from the [YStemAndChess](https://github.com/YSTEMandChess/app.ystemandchess.com/wiki/YStemAndChess) component come here to alter the chess board. When the chess board has been updated this component will send a POST to the [YStemAndChess](https://github.com/YSTEMandChess/app.ystemandchess.com/wiki/YStemAndChess) to then update the [chessServer](Add url here).
+[ChessboardJS](https://chessboardjs.com/) is used to create the chessboard itself. If a developer seeks to alter styling to the chess board they will have to do it with this library. POSTS from the [YStemAndChess](https://github.com/YSTEMandChess/app.ystemandchess.com/wiki/YStemAndChess) component come here to alter the chess board. When the chess board has been updated this component will send a POST to [YStemAndChess](https://github.com/YSTEMandChess/app.ystemandchess.com/wiki/YStemAndChess) to then update the [chessServer](Add url here).
 
 ## ChessJS
 
