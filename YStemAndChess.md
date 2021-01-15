@@ -38,3 +38,9 @@ This directory contains the code for all of the pages across the site. Let's go 
 
 The `play` component is a component used across pages to display the chess board to student/mentor sessions. This component additionally contains the [Agora](https://www.agora.io/en/) module which is used as our video streaming service. We use web sockets to transfer events on the front-end to the our [ChessServer](Add url here) component. Once our chess server has sent a socket message back to our `play` component we post the data to our chess client component. The chess board itself and logic is contained within the [ChessClient](https://github.com/YSTEMandChess/app.ystemandchess.com/wiki/ChessClient) component outside of Angular.
 
+The 'piece-lessons' component is the component used to allow students to choose lessons. Code in this component deals with the stock fish server, and GET requests to our API for the lessons. The child component of this component is `play-lesson`, which will display the chess board to the user.
+
+The other components within the `pages` directory are all different pages across the site. None of them are a child component in any way, unlike the other components I discussed.
+
+
+
