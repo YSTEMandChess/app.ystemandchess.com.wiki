@@ -98,7 +98,7 @@ To begin the development servers, please follow these steps listed below.
 Start by going into the YStemAndChess directory and running `npm i`. This will install all the packages we need to run the development environment. 
 ***Make sure Angular-CLI is installed afterwards by using the `ng` command. If it is not installed, you can install it using the command `npm install -g @angular/cli`.***
 
-After installing the packages, head back out to the root of our directory using `cd ..`. We now want to build the docker images that we need to run.
+After installing the packages, head back out to the root of our directory using `cd ..` and then navigate into the scripts folder. We now want to build the docker images that we need to run.
 We can do this by using the command `bash tag_build_containers.sh`.
 ***If you are on Linux, use this command instead: `sudo bash tag_build_containers.sh`.***
 
