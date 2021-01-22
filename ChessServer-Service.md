@@ -20,7 +20,7 @@ The new state message tells the server one of the players made a move, so this m
 
 ### Create New Game
 
-This message only differs from the `new game` message by the server not having to add the student and mentor to the ongoing games array. Both players simply receive a new chess game FEN and a random color(black or white).
+This message only differs from the `new game` message by not having to add the student and mentor to the ongoing games array. Both players simply receive a new chess game FEN and a random color(black or white).
 
 ### Flip Board
 
