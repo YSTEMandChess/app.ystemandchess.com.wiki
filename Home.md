@@ -19,3 +19,6 @@ Instructions for setting up the development environment can be found [here](http
 ## Visualization of the Microservice Architecture
 
 ![Image](https://media.discordapp.net/attachments/543606630957187073/794040466051039272/unknown.png)
+
+
+## Technologies
