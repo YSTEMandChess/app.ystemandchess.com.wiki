@@ -115,6 +115,12 @@ Also, make sure you run the terminal AS AN ADMINISTRATOR!!!!!!***
 
 &nbsp; 
 
+# Potential Set Up Issues
+
+These are some potential issues that could be encountered when setting up your development environment.
+
+&nbsp;
+
 # Running Tests in YStemAndChess Directory
 
 We use karma and jasmine to test front end functionality. To run tests simply run `ng test` inside of the YStemAndChess directory. Tests will automatically be re-run whenever you make a saved change to the source code. If tests do not work you may need to go into the `karma.conf.js` file in root and add your browser to the browsers array. 
