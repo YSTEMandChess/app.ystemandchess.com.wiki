@@ -16,7 +16,7 @@ The end game message simply removes both players from the on going games data st
 
 ### New State
 
-The new state message tells the server one of the players made a move, so this move needs to updated on the other users screen.
+The new state message tells the server one of the players made a move, so this move needs to be updated on the other users screen.
 
 ### Create New Game
 
