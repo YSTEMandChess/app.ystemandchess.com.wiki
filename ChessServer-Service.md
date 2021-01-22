@@ -8,7 +8,7 @@ The server listens to a variety of messages from our web sockets. Here are the m
 
 ### New Game
 
-As one would imagine the server creates a new chess game between the mentor and the student. This is achieved by sending a starting chess FEN to both players, randomly determining who starts as black or white and adding both players to an on going games data structure. The on going games data structure contains all games currently running on the server.
+As one would imagine the server creates a new chess game between the mentor and student. This is achieved by sending a starting chess FEN to both players, randomly determining who starts as black or white, and adding both players to an on going games data structure. The on going games data structure contains all games currently running on the server.
 
 ### End Game
 
