@@ -4,5 +4,5 @@ This component is a NodeJS server that uses an npm [Stock Fish](https://www.npmj
 
 # How it Works
 
-The [YStemAndChess](https://github.com/YSTEMandChess/app.ystemandchess.com/wiki/YStemAndChess-Service) Component sends a POST to this server with the current FEN of the game. We pass the current FEN to the stock fish library which generates an optimal move. These results get sent back to the [YStemAndChess](ttps://github.com/YSTEMandChess/app.ystemandchess.com/wiki/YStemAndChess-Service) Component.
+The [YStemAndChess](https://github.com/YSTEMandChess/app.ystemandchess.com/wiki/YStemAndChess-Service) Component sends a POST to this server with the current FEN of the game. We pass the current FEN to the stock fish library which generates an optimal move. These results get sent back to the [YStemAndChess](https://github.com/YSTEMandChess/app.ystemandchess.com/wiki/YStemAndChess-Service) Component.
 
