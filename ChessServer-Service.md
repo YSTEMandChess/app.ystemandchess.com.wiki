@@ -24,10 +24,10 @@ This message only differs from the `new game` message by not having to add the s
 
 ### Flip Board
 
-This message simply flips the view of the chess board for a student and mentor. The primary purpose of this feature is for mentors to teach more efficiently.
+This message flips the view of the chess board for a student and mentor. The primary purpose of this feature is for mentors to teach more efficiently.
 
 ### Game Over
 
-This message sends the final board state to both the mentor and student, and allow the front-end to know that the game is over to display the game over message.
+This message sends the final board state to both mentor and student, and allows the front-end to know that the game is over to display a game over message.
 
 
