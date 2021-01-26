@@ -119,6 +119,10 @@ Also, make sure you run the terminal AS AN ADMINISTRATOR!!!!!!***
 
 These are some potential issues that could be encountered when setting up your development environment.
 
+**docker-compose up -d**
+
+If docker-compose complains that port 80 is already in use then you will have to kill the process using port 80 on your machine. For Ubuntu use this command to find the process `sudo netstat -plnt` using port 80, then use this command to kill the process `sudo kill {PID}`.
+
 &nbsp;
 
 # Running Tests in YStemAndChess Directory
