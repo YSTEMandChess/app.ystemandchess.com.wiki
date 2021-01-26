@@ -95,7 +95,7 @@ Congrats! You have learned the basic commands and techniques to use GitHub!
 
 To begin the development servers, please follow these steps listed below.
 
-Start by going into the YStemAndChess, chessServer, chessClient, and stockfishServer directories and running `npm i` in each one. This will install all the packages we need to run the development environment. 
+Start by going into the YStemAndChess, chessServer, chessClient, and stockfishServer directories and running `npm i` in each. This will install all the packages we need to run the development environment. 
 ***Make sure Angular-CLI is installed afterwards by using the `ng` command. If it is not installed, you can install it using the command `npm install -g @angular/cli`.***
 
 After installing the packages, head back out to the root of our directory using `cd ..` and then navigate into the scripts folder. We now want to build the docker images that we need to run.
