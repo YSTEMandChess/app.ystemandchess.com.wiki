@@ -39,3 +39,8 @@ On Linux, use the command `sudo -i` to login as root. Then use the commands: `do
 
 On Windows, just delete the images from the application Docker Desktop and then rebuild.
 
+## Case #7:
+Only chessserver, stockfishserver, and reverse-proxy-server have exit.
+
+### Solution:
+Do an `npm install` in their respective folders and rebuild the containers.
