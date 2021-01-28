@@ -1,4 +1,4 @@
-# Steps to do if you are having trouble running the environment:
+# Steps to do if you are having trouble running the environment
 If none of these solutions worked, feel free to message one of the managers/leads and ask for their assistance. 
 
 ## Case #1:
