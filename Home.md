@@ -1,6 +1,6 @@
 # Welcome to the Y STEM and Chess Wiki!
 
-Y Stem and Chess (YSC) is a 501(c)(3) not-for-profit organization which helps to bring chess and stem education to underprivileged children. YSC is current located in Boise, Idaho but soon will expand to around the world!
+Y Stem and Chess (YSC) is a 501(c)(3) not-for-profit organization Teaching underserved children chess, math, and computer science to empower them to pursue STEM majors/professions with the support of professionals. We are going to expand around the world with your help!
 
 This repository stores the code for the website found [here](https://ystemandchess.com) which will soon allow for video tutoring of chess along with lessons and integrates the Stockfish engine to support engine play as well.
 
