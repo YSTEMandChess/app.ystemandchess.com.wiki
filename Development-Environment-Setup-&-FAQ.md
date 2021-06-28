@@ -1,25 +1,5 @@
 # Installation of the Development Environment 
-All you need to run our development environment is Docker. 
 
-##### Linux
-
-To install Docker, please use the command `sudo apt install docker.io`. This will install Docker onto your machine which would give you access to Docker and docker-compose.
-After the installation is complete, use the command `sudo systemctl start docker` to start Docker and `sudo systemctl enable docker` to allow Docker to start when you login to your OS. 
-
-##### Windows
-
-To install Docker, click the following [link](https://hub.docker.com/editions/community/docker-ce-desktop-windows/). 
-Follow the steps to install Docker properly and then restart your computer. Once your computer restarts, try to run Docker.
-***If it doesn't start and asks for you to enable virtualization, follow this [guide](https://docs.docker.com/docker-for-windows/troubleshoot/) 
-for enabling virtualization. You will need to enable this in your computer's BIOS.
-&nbsp; 
-I would also recommend installing the new [Windows Subsystem for Linux for Docker](https://docs.microsoft.com/en-us/windows/wsl/wsl2-kernel).***
-&nbsp;
-
-##### MacOS
-
-To install Docker, click the following [link](https://docs.docker.com/docker-for-mac/install/).
-Follow the steps to install Docker properly and you should be good!
 
 ## Adding Environment Variables 
 Now go into the chessClient directory and run `npm i dotenv`
@@ -28,7 +8,7 @@ Repeat this step in chessServer as well
 
 &nbsp;
 
-The last step is to add environment files to the app, which you will be given if working with us, otherwise you will have to use your personal accounts. Below is a list of all the directories in root and where to place your env files for each directory if you want to do it manually. Otherwise run the given `create_envs.sh` script from root by typing `bash create_envs.sh`
+The last step is to add environment files to the app, which you will be given if working with us, otherwise you will have to use your personal accounts. Below is a list of all the directories in root and where to place your env files for each directory if you want to do it manually. Otherwise, run the given `create_envs.sh` script from the root by typing `bash create_envs.sh`
 
 ###### THIS IS ONLY TESTED ON UBUNTU
 
@@ -93,10 +73,10 @@ Congrats! You have learned the basic commands and techniques to use GitHub!
 
 # Running the Development Environment
 
-To begin the development servers, please follow these steps listed below.
+To begin the development of servers, please follow the steps listed below.
 
 Start by going into the YStemAndChess, chessServer, chessClient, and stockfishServer directories and running `npm i` in each. This will install all the packages we need to run the development environment. 
-***Make sure Angular-CLI is installed afterwards by using the `ng` command. If it is not installed, you can install it using the command `npm install -g @angular/cli`.***
+***Make sure Angular-CLI is installed afterward by using the `ng` command. If it is not installed, you can install it using the command `npm install -g @angular/cli`.***
 
 After installing the packages, head back out to the root of our directory using `cd ..` and then navigate into the scripts folder. We now want to build the docker images that we need to run.
 We can do this by using the command `bash tag_build_containers.sh`.
@@ -127,13 +107,13 @@ If docker-compose complains that port 80 is already in use then you will have to
 
 # Running Tests in YStemAndChess Directory
 
-We use karma and jasmine to test front end functionality. To run tests simply run `ng test` inside of the YStemAndChess directory. Tests will automatically be re-run whenever you make a saved change to the source code. If tests do not work you may need to go into the `karma.conf.js` file in root and add your browser to the browsers array. 
+We use karma and jasmine to test front-end functionality. To run tests simply run `ng test` inside of the YStemAndChess directory. Tests will automatically be re-run whenever you make a saved change to the source code. If tests do not work you may need to go into the `karma.conf.js` file in the root and add your browser to the browser's array. 
 
 &nbsp; 
 
 # Adding New Lessons
 
-Adding new lessons to the YStem app is farily simple. All one must do is under the "lessons" collection, select the piece you wish to add a lesson for. You need to add a lesson number, start FEN, end FEN, and end square so it can be highlighted on the board. If you do not want to highlight a square on the board simply leave that section blank. Below is an example of input for lessons being created.
+Adding new lessons to the YStem app is fairly simple. All you have to do is under the "lessons" collection, select the piece you wish to add a lesson for. You need to add a lesson number, start FEN, end FEN, and end square so it can be highlighted on the board. If you do not want to highlight a square on the board simply leave that section blank. Below is an example of input for lessons being created.
 
 
 `lessonNumber: 5`
@@ -145,6 +125,6 @@ Adding new lessons to the YStem app is farily simple. All one must do is under t
 `endSquare: "e4"`
 
 
-Once this is added to the database the lesson will be generated when a user reaches that lesson number. I like to use https://lichess.org/editor to create a starting lesson FEN. From there it is easiest to get the ending lesson FEN by going to that lesson number on the YStem app and moving to the desired end position. The current FEN will be output in the browser console. The reason the end FEN cannot be achieved in other editors is becuase they do not update color and turns completed. Plus you have to see which moves Stockfish makes when you move to the end square. Stockfish will always make the same move if you do, becuase stockfish will only make the optimal move.
+Once this is added to the database the lesson will be generated when a user reaches that lesson number. I like to use https://lichess.org/editor to create a starting lesson FEN. From there it is easiest to get the ending lesson FEN by going to that lesson number on the YStem app and moving to the desired end position. The current FEN will be output in the browser console. The reason the end FEN cannot be achieved in other editors is that they do not update the color and turns completed. Plus you have to see which moves Stockfish makes when you move to the end square. Stockfish will always make the same move if you do because stockfish will only make the optimal move.
 
 
